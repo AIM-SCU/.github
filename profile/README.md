@@ -1,5 +1,5 @@
 ## AIM Lab
-**Santa Clara University | Directed by Dr. Oana Ignat**
+**Santa Clara University | Led by Dr. Oana Ignat**
 
 The **AIM Lab** builds equitable AI systems for people — across languages, cultures, and modalities.
 
