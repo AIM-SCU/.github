@@ -1,25 +1,35 @@
-## AIM Lab
-**Santa Clara University | Led by Dr. Oana Ignat**
+## AIM Lab | AI for Social Impact
 
-The **AIM Lab** researches and build AI models and datasets for people — across languages, cultures, and modalities.
+**Santa Clara University | Led by [Dr. Oana Ignat](https://oanaignat.github.io/)**
 
-We work at the intersection of:
-- 🌐 **Cross-cultural & multilingual AI**
-- 🤝 **Multi-agent and pluralistic alignment**
-- 🖼️ **Multimodal generation (text, image, video)**
-- 🎓 **AI for education and mentorship**
-- ⚖️ **Fairness, ethics, and representation**
+Our *aim* is to **advance AI research through a better understanding of human needs.**
 
-Our research combines dataset creation, AI model design, and comprehensive evaluation to develop practical AI solutions that are both accurate and socially grounded.
+We conduct research at the intersection of natural language processing (NLP), computer vision (CV), and human-centered AI. We build models, datasets, and evaluation metrics to understand what AI can and cannot do, how it can complement human expertise, and how to measure its impact in practice.
 
-## 🔬 Recent Projects
+## Research Directions
 
-- **MentorQA** — multilingual mentorship-focused QA beyond factual correctness. 📄 https://arxiv.org/pdf/2601.17173
-- **MemeXGen** — cross-cultural meme transcreation (Chinese ↔ US), studying how multimodal humor adapts across cultures while preserving intent and meaning. 📄 https://arxiv.org/pdf/2602.02510
-- **MosAIG** — multicultural text-to-image generation benchmark evaluating how well generative models represent diverse cultural identities. 📄 https://arxiv.org/pdf/2502.15972
+- 🤝 **AI for Social Impact** — How can AI address human needs and improve people's lives?
+- 🌐 **Multilingual and Multicultural AI** — How can AI adapt to different languages, cultures, and socioeconomic contexts?
+- 🔍 **AI Evaluation and Reliability** — When can people trust a model's judgment, and what kinds of mistakes do common benchmarks miss?
 
-> **Ultimately, research is for people and can enable demographic-aware technologies that make a lasting positive impact on society.**  — [*Why AI is WEIRD*](https://ojs.aaai.org/index.php/AAAI/article/view/35092) 
+We collaborate with social entrepreneurs and interdisciplinary partners to identify real-world needs and develop and evaluate AI solutions in practice.
+
+## 🔬 Selected Projects
+
+- **[MentorQA](https://arxiv.org/abs/2601.17173)** — Evaluating whether AI can provide meaningful mentorship across languages, beyond factual correctness.
+
+- **[MemeXGen](https://arxiv.org/abs/2602.02510)** — Exploring how multimodal humor can be adapted between Chinese and US cultures while preserving its meaning and intent.
+
+- **[MosAIG](https://arxiv.org/abs/2502.15972)** — Evaluating how well text-to-image models represent different cultures and how to improve cultural relevance in generated images.
+
+## Explore Our Work
+
+- 📄 [Publications](https://oanaignat.github.io/aim/#publications)
+- 🤗 [Models and Datasets](https://huggingface.co/AIM-SCU)
+- 👥 [Lab Members](https://oanaignat.github.io/aim/#people)
+
+---
 
 📍 Santa Clara University, Silicon Valley  
-🌐 https://oanaignat.github.io/aim/  
-🏫 https://www.scu.edu/engineering/faculty/ignat-oana/
+🌐 [AIM Lab Website](https://oanaignat.github.io/aim/)  
+🏫 [Faculty Profile](https://www.scu.edu/engineering/faculty/ignat-oana/)
